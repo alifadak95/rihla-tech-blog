@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4ee">
+  <meta name="description" content="رحّال — دليلك العربي للتطبيقات المفيدة، السفر الذكي، والتصوير بحكاية.">
+  <title>رحّال | تطبيقات مفيدة، سفر أجمل</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#content">انتقل إلى المحتوى</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="رحّال، الصفحة الرئيسية">
+        <span class="brand-mark" aria-hidden="true">ر</span>
+        <span>رَحّال<span class="brand-dot">.</span></span>
+      </a>
+      <nav class="main-nav" aria-label="التنقل الرئيسي">
+        <a href="#latest">أحدث المقالات</a>
+        <a href="#topics">الأقسام</a>
+        <a href="#about">عن رحّال</a>
+      </nav>
+      <a class="header-cta" href="#latest">اكتشف الحكايات <span aria-hidden="true">←</span></a>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero container" id="top" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> مساحة صغيرة لاكتشاف الكبير</p>
+        <h1 id="hero-title">خلّ رحلتك<br><span>أذكى وأجمل.</span></h1>
+        <p class="hero-description">حكايات سفر من القلب، تطبيقات تستحق مكانًا في هاتفك، وأفكار تصوير تحفظ اللحظة كما عشتها.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#latest">ابدأ القراءة <span aria-hidden="true">←</span></a>
+          <span class="reader-note"><span class="reader-avatars" aria-hidden="true"><i>س</i><i>ل</i><i>م</i></span> دليلك القادم يبدأ هنا</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="مشهد ساحلي ملهم للسفر">
+        <img src="https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="قرية ساحلية ملوّنة تطل على البحر" fetchpriority="high">
+        <div class="photo-stamp"><span>وجهة الأسبوع</span><strong>ريڤييرا ليغوريا</strong><small>إيطاليا · 5 دقائق قراءة</small></div>
+        <span class="sun-mark" aria-hidden="true">✳</span>
+      </div>
+      <div class="hero-bottom"><span>01 — 03</span><span class="hero-rule"></span><span>أماكن، أدوات، وذكريات</span></div>
+    </section>
+
+    <section class="topics-section" id="topics" aria-labelledby="topics-title">
+      <div class="container topics-inner">
+        <div><p class="eyebrow">اختر مزاجك</p><h2 id="topics-title">من وين نبدأ؟</h2></div>
+        <div class="topic-list">
+          <button class="topic-card topic-travel" type="button" data-topic="travel"><span class="topic-icon" aria-hidden="true">↗</span><span><strong>دروب السفر</strong><small>وجهات وتجارب بلا تعقيد</small></span><span class="topic-arrow" aria-hidden="true">←</span></button>
+          <button class="topic-card topic-apps" type="button" data-topic="apps"><span class="topic-icon" aria-hidden="true">⌘</span><span><strong>تطبيقات مفيدة</strong><small>خيارات آمنة وقانونية</small></span><span class="topic-arrow" aria-hidden="true">←</span></button>
+          <button class="topic-card topic-photo" type="button" data-topic="photo"><span class="topic-icon" aria-hidden="true">◉</span><span><strong>عين المصوّر</strong><small>خلّ الصورة تحكي</small></span><span class="topic-arrow" aria-hidden="true">←</span></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="latest-section container" id="latest" aria-labelledby="latest-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">من دفتر رحّال</p><h2 id="latest-title">حكايات تستاهل وقتك<span class="brand-dot">.</span></h2></div>
+        <label class="search-box"><span class="search-icon" aria-hidden="true">⌕</span><span class="visually-hidden">ابحث في المقالات</span><input id="search" type="search" placeholder="ابحث عن وجهة أو فكرة..." autocomplete="off"></label>
+      </div>
+      <div class="filter-row" role="group" aria-label="تصفية المقالات حسب القسم">
+        <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">الكل <span>06</span></button>
+        <button class="filter-button" type="button" data-filter="travel" aria-pressed="false">السفر</button>
+        <button class="filter-button" type="button" data-filter="apps" aria-pressed="false">التطبيقات</button>
+        <button class="filter-button" type="button" data-filter="photo" aria-pressed="false">التصوير</button>
+      </div>
+      <div class="article-grid" id="article-grid" aria-live="polite"></div>
+      <p class="empty-state" id="empty-state" hidden>ما لقينا نتيجة بهالكلمات. جرّب بحثًا ثانيًا.</p>
+    </section>
+
+    <section class="quote-band" aria-label="اقتباس عن السفر"><div class="container quote-inner"><span class="quote-mark" aria-hidden="true">“</span><p>السفر مو بس إنك تغيّر مكانك، أحيانًا هو إنك تشوف المكان القديم بعين جديدة.</p><span class="quote-caption">— من دفتر رحّال</span><span class="quote-spark" aria-hidden="true">✳</span></div></section>
+
+    <section class="about-section container" id="about">
+      <div class="about-art"><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="طريق جبلي هادئ وسط طبيعة خضراء" loading="lazy"><span class="about-sticker">على مهل<br>وبفضول</span></div>
+      <div class="about-copy"><p class="eyebrow">أهلًا، أنا رحّال</p><h2>مدونة لكل شخص يحب يكتشف <span>شي جديد.</span></h2><p>نجمع هنا أدلة عملية لرحلات أمتع، مراجعات صادقة لتطبيقات قانونية تساعدك، ونصائح تصوير بسيطة. محتوى عربي خفيف، وتجارب تحترم وقتك وخصوصيتك.</p><a class="text-link" href="#latest">تصفّح كل الحكايات <span aria-hidden="true">←</span></a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-top"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">ر</span><span>رَحّال<span class="brand-dot">.</span></span></a><p>خطوة صغيرة، حكاية كبيرة.</p><a class="back-top" href="#top">للأعلى ↑</a></div><div class="container footer-bottom"><span>© <span id="year"></span> رحّال. صُنع بحبّ وفضول.</span><span>المحتوى عن التطبيقات يوصي ببرامج قانونية وآمنة فقط.</span></div></footer>
+
+  <dialog class="article-dialog" id="article-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" id="dialog-close" type="button" aria-label="إغلاق المقال">×</button>
+    <div id="dialog-content"></div>
+  </dialog>
+</body>
+</html>
